@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jandervenanciocorretorimobiliario.guga-sites.com.br/sitemap.xml
